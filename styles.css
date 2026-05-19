@@ -1,0 +1,41 @@
+/*Los colores q le puse no son los finales, estan más que nada para diferenciar las zonas*/
+main{
+    padding: 100px;
+    
+}
+header{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;  
+    background-color: beige;
+}
+.header-arriba{
+    display: flex;
+    flex-direction: row;
+    align-self: center;
+}
+.logo{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;     
+}
+.header-cuenta{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+.header-botones{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;background-color: lightblue;
+    align-content: center;
+}
+
+.contenedor-cosas{
+    background-color: lightpink;
+}
+
+footer{
+    background-color: lightsteelblue;
+}
